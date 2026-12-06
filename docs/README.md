@@ -8,7 +8,7 @@ This is a plugin to import and export Kenshi 3D assets to Blender.
 ## Requirements
 
 - Windows
-- Blender 2.79 or later
+- Blender 2.79 - 5.3
 
 
 ## Features

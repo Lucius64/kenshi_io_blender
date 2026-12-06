@@ -8,7 +8,7 @@ Kenshiの3DアセットをBlenderにインポート及びエクスポートす�
 ## 要件
 
 - Windows
-- Blender 2.79以上
+- Blender 2.79 - 5.3
 
 
 ## 機能
